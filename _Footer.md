@@ -1,0 +1,1 @@
+&copy; FridayAfternoon 2018
